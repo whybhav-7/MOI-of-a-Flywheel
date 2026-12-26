@@ -1,0 +1,6 @@
+{
+  "name": "Flywheel Moment of Inertia Lab",
+  "description": "Interactive 3D physics lab simulation for determining the moment of inertia of a wall-mounted flywheel with Vernier caliper inspection, digital stopwatch, observation tables, and live regression graphs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
